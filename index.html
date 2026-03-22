@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resourcely - Interactive UI</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <div class="logo-m">M</div>
+            <div class="menu-icons">
+                <a href="#page-4" class="icon" title="Dashboard"><i class="fa-solid fa-border-all"></i></a>
+                <a href="#page-3" class="icon" title="Calendar"><i class="fa-regular fa-calendar"></i></a>
+                <a href="#page-1" class="icon active" title="Home"><i class="fa-solid fa-house"></i></a>
+                <a href="#page-3" class="icon" title="Messages"><i class="fa-regular fa-envelope"></i></a>
+                <a href="#page-4" class="icon" title="Settings"><i class="fa-solid fa-gear"></i></a>
+                <a href="#page-2" class="icon" title="Hub"><i class="fa-solid fa-shield-halved"></i></a>
+            </div>
+            <div class="exit-icon">
+                <a href="#" class="icon" title="Logout"><i class="fa-solid fa-arrow-right-from-bracket"></i></a>
+            </div>
+        </nav>
+
+        <!-- Main Scrolling Content -->
+        <main class="main-content">
+            
+            <!-- PAGE 1 -->
+            <section id="page-1" class="page-section">
+                <header class="top-nav">
+                    <div class="brand">Resourcely</div>
+                    <ul class="nav-links">
+                        <li><a href="#page-1" class="active">Home</a></li>
+                        <li><a href="#page-2">Categories</a></li>
+                        <li><a href="#page-3">About</a></li>
+                        <li><a href="#page-4">Contact Us</a></li>
+                        <li><a href="#page-2">Blogs</a></li>
+                    </ul>
+                    <div class="nav-actions">
+                        <div class="search-bar-small">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="text" placeholder="Search Something">
+                        </div>
+                        <img src="/images/profile.png" alt="Profile" class="profile-pic-small" onerror="this.src='https://ui-avatars.com/api/?name=Arun&background=FFC107'">
+                        <button class="btn btn-outline">Download</button>
+                    </div>
+                </header>
+
+                <div class="hero-section">
+                    <div class="hero-content">
+                        <h1>India’s #1<br>Learning Platform</h1>
+                        <p>Free Online Access<br>to NCERT textbooks & more</p>
+                        <div class="hero-buttons">
+                            <a href="#page-2" class="btn btn-primary">Get Started</a>
+                            <a href="#" class="btn btn-secondary">Login</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="images/student-hero.png" alt="Student Hero" onerror="this.src='https://placehold.co/500x350/E3F2FD/1976D2?text=Hero+Illustration'">
+                    </div>
+                </div>
+
+                <div class="categories-container">
+                    <div class="category-label"><span>Categories</span></div>
+                    <div class="categories-grid">
+                        <div class="cat-card">
+                            <div class="cat-icon"><i class="fa-solid fa-calculator"></i></div> 
+                            <span>Maths</span>
+                        </div>
+                        <div class="cat-card">
+                            <div class="cat-icon"><i class="fa-solid fa-flask"></i></div> 
+                            <span>Chemistry</span>
+                        </div>
+                        <div class="cat-card">
+                            <div class="cat-icon"><i class="fa-solid fa-car"></i></div> 
+                            <span>Physics</span>
+                        </div>
+                        <div class="cat-card">
+                            <div class="cat-icon"><i class="fa-solid fa-font"></i></div> 
+                            <span>English</span>
+                        </div>
+                        <div class="cat-card">
+                            <div class="cat-icon"><i class="fa-solid fa-dna"></i></div> 
+                            <span>Biology</span>
+                        </div>
+                        <div class="cat-card">
+                            <div class="cat-icon"><i class="fa-solid fa-book"></i></div> 
+                            <span>Humanities</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PAGE 2 -->
+            <section id="page-2" class="page-section">
+                <div class="top-stats-row">
+                    <div class="stat-card">
+                        <div class="stat-number">01</div>
+                        <div class="stat-details">
+                            <span class="stat-label">Average Score</span>
+                            <span class="stat-value">4.8</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fa-solid fa-trophy"></i></div>
+                        <div class="stat-details">
+                            <span class="stat-label">Total Points</span>
+                            <span class="stat-value">225</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fa-solid fa-flag"></i></div>
+                        <div class="stat-details">
+                            <span class="stat-label">Attendance</span>
+                            <span class="stat-value">19/20</span>
+                        </div>
+                    </div>
+                    <div class="top-right-actions">
+                        <div class="bell-icon"><i class="fa-regular fa-bell"></i></div>
+                        <img src="images/profile.png" alt="Profile" class="profile-pic" onerror="this.src='https://ui-avatars.com/api/?name=Arun&background=FFC107'">
+                    </div>
+                </div>
+
+                <div class="resource-layout">
+                    <div class="resource-main">
+                        <h2><i class="fa-brands fa-envira"></i> Resource Hub</h2>
+                        
+                        <div class="trending-section">
+                            <h3>Trending</h3>
+                            <div class="trending-cards">
+                                <div class="trend-card">
+                                    <h4>Array</h4>
+                                    <p class="trend-sub">geek4geek.array</p>
+                                    <div class="chart-placeholder">[ 2 | 5 | 1 ]</div>
+                                </div>
+                                <div class="trend-card">
+                                    <i class="fa-regular fa-star top-right-star"></i>
+                                    <h4>String</h4>
+                                    <p class="trend-sub">geek4geek.string</p>
+                                    <div class="chart-placeholder">[ a | b | c ]</div>
+                                </div>
+                                <div class="trend-card">
+                                    <h4>Stacks</h4>
+                                    <p class="trend-sub">geek4geek.stacks</p>
+                                    <div class="chart-placeholder">[ | | ]</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="solve-section">
+                            <div class="solve-badge">Solve 2.0</div>
+                            <ul class="solve-list">
+                                <li>
+                                    <div class="list-left">
+                                        <span class="bullet">•</span> 
+                                        <span class="list-title">Longest Substring Without Repeating Characters</span>
+                                    </div>
+                                    <div class="tags">
+                                        <span class="tag">Hash Table</span>
+                                        <span class="tag">String</span>
+                                        <span class="tag">Sliding Window</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="list-left">
+                                        <span class="bullet">•</span> 
+                                        <span class="list-title">Median of Two Sorted Arrays</span>
+                                    </div>
+                                    <div class="tags">
+                                        <span class="tag">Array</span>
+                                        <span class="tag">Binary Search</span>
+                                        <span class="tag">Mid Level</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="list-left">
+                                        <span class="bullet">•</span> 
+                                        <span class="list-title">Longest Substring Without Repeating Characters</span>
+                                    </div>
+                                    <div class="tags">
+                                        <span class="tag">Hash Table</span><span class="tag">String</span><span class="tag">Sliding Window</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="list-left">
+                                        <span class="bullet">•</span> 
+                                        <span class="list-title">Longest Substring Without Repeating Characters</span>
+                                    </div>
+                                    <div class="tags">
+                                        <span class="tag">Hash Table</span><span class="tag">String</span><span class="tag">Sliding Window</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="list-left">
+                                        <span class="bullet">•</span> 
+                                        <span class="list-title">Longest Substring Without Repeating Characters</span>
+                                    </div>
+                                    <div class="tags">
+                                        <span class="tag">Hash Table</span><span class="tag">String</span><span class="tag">Sliding Window</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="resource-sidebar">
+                        <h2>Arun’s Hub</h2>
+                        <div class="search-bar">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="text" placeholder="Search Something">
+                        </div>
+                        
+                        <div class="side-card">
+                            <h4>Resource Hub</h4>
+                            <ul>
+                                <li>• Arrays</li>
+                                <li>• Strings</li>
+                                <li>• Stacks</li>
+                            </ul>
+                        </div>
+                        <div class="side-card">
+                            <h4>Saved Resources</h4>
+                            <ul>
+                                <li>• DSA</li>
+                                <li>• watchlist</li>
+                                <li>• linked list</li>
+                                <li>• math</li>
+                                <li>• chem</li>
+                                <li>• arrays</li>
+                                <li>• mock</li>
+                            </ul>
+                        </div>
+                        <div class="side-card">
+                            <h4>Private Links</h4>
+                            <ul class="links-list">
+                                <li>geek4geek.array</li>
+                                <li>geek4geek.string</li>
+                                <li>geek4geek.stack</li>
+                                <li>geek4geek.queue</li>
+                                <li>geek4geek.tree</li>
+                            </ul>
+                        </div>
+                        <div class="illustration-bottom">
+                            <img src="images/illustration-hub.png" alt="Hub Illustration" onerror="this.src='https://placehold.co/200x120/fce4ec/e91e63?text=Girl+Reading'">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PAGE 3 -->
+            <section id="page-3" class="page-section">
+                <div class="top-row-alt">
+                     <div class="top-right-actions">
+                        <div class="bell-icon"><i class="fa-regular fa-bell"></i></div>
+                        <img src="images/profile.png" alt="Profile" class="profile-pic" onerror="this.src='https://ui-avatars.com/api/?name=Arun&background=FFC107'">
+                    </div>
+                </div>
+                
+                <div class="dashboard-top-grid">
+                    <div class="welcome-card">
+                        <div class="welcome-text">
+                            <p class="greeting">Good Evening</p>
+                            <h2>Arun</h2>
+                            <h3 class="course-promo">Have You Seen the New<br>Vocabulary<br>Course that has come out yet?</h3>
+                            <button class="btn btn-dark">Start Course</button>
+                        </div>
+                        <div class="welcome-illustration">
+                            <img src="images/illustration-evening.png" alt="Reading" onerror="this.src='https://placehold.co/250x180/ffebee/e53935?text=Illustration'">
+                        </div>
+                    </div>
+                    
+                    <div class="calendar-card">
+                        <div class="calendar-header">
+                            <i class="fa-solid fa-chevron-left"></i>
+                            <h3>March 2029</h3>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </div>
+                        <div class="calendar-days">
+                            <div class="day"><span>Mon</span><strong>23</strong></div>
+                            <div class="day"><span>Tue</span><strong>24</strong></div>
+                            <div class="day"><span>Wed</span><strong>25</strong></div>
+                            <div class="day"><span>Thu</span><strong>26</strong></div>
+                            <div class="day"><span>Fri</span><strong>27</strong></div>
+                            <div class="day"><span>Sat</span><strong>28</strong></div>
+                            <div class="day"><span>Sun</span><strong>29</strong></div>
+                            <div class="day"><span>Mon</span><strong>30</strong></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-mid-grid">
+                    <div class="left-col">
+                        <h3 class="section-title">Your Progress</h3>
+                        <div class="progress-cards">
+                            <div class="prog-card">
+                                <div class="prog-icon"><i class="fa-solid fa-square-root-variable"></i></div>
+                                <h4>Lines and angles</h4>
+                                <div class="progress-bar"><div class="fill" style="width: 40%"></div></div>
+                            </div>
+                            <div class="prog-card">
+                                <div class="prog-icon"><i class="fa-solid fa-circle-notch"></i></div>
+                                <h4>Ellipse</h4>
+                                <div class="progress-bar"><div class="fill" style="width: 30%"></div></div>
+                            </div>
+                            <div class="prog-card">
+                                <div class="prog-icon"><i class="fa-solid fa-bezier-curve"></i></div>
+                                <h4>Hyperbola</h4>
+                                <div class="progress-bar"><div class="fill" style="width: 60%"></div></div>
+                            </div>
+                        </div>
+
+                        <h3 class="section-title mt-40">Top Articles For You</h3>
+                        <div class="articles-grid">
+                            <div class="article-card">
+                                <img src="images/illustration-article1.png" alt="Article 1" onerror="this.src='https://placehold.co/300x150/e0f7fa/00bcd4?text=Article+1'">
+                                <p>"Master Vocabulary through Contextual Usage" is a compilation of 50 scintillating stories</p>
+                            </div>
+                            <div class="article-card">
+                                <img src="images/illustration-article2.png" alt="Article 2" onerror="this.src='https://placehold.co/300x150/f3e5f5/9c27b0?text=Article+2'">
+                                <p>The phrase "embarking on a journey" functions as a verbal phrase used to describe the act of beginning a significant undertaking or experience.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="right-col">
+                        <h3 class="section-title">Upcoming Courses</h3>
+                        <div class="course-list">
+                            <div class="course-card">
+                                <div class="tags">
+                                    <span class="tag-blue">Beginner</span>
+                                    <span class="tag-gray">Grammar</span>
+                                </div>
+                                <div class="course-info">
+                                    <h4>English Grammar</h4>
+                                    <span class="price">$ 50.96</span>
+                                </div>
+                                <p>Discover Pinterest's best ideas and inspiration for Maths logo design. Get inspired and try out new things...</p>
+                                <button class="btn btn-purple">Buy Course</button>
+                            </div>
+                            <div class="course-card">
+                                <div class="tags">
+                                    <span class="tag-blue">Intermediate</span>
+                                    <span class="tag-gray">Vocabulary</span>
+                                </div>
+                                <div class="course-info">
+                                    <h4>Idioms about Friendship</h4>
+                                    <span class="price">$ 25.96</span>
+                                </div>
+                                <p>Discover Pinterest's best ideas and inspiration for Maths logo design. Get inspired and try out new things...</p>
+                                <button class="btn btn-purple">Buy Course</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PAGE 4 -->
+            <section id="page-4" class="page-section">
+                <div class="trophy-road-grid">
+                    <div class="trophy-column">
+                        <h3 class="section-title">Trophy Road</h3>
+                        <div class="user-strip">
+                            <img src="images/avatar-maya.png" alt="Maya" class="avatar" onerror="this.src='https://ui-avatars.com/api/?name=Maya&background=F8BBD0'">
+                            <span class="name">Maya</span>
+                            <div class="stats">
+                                <span>Course Completion</span><span>98%</span>
+                            </div>
+                            <div class="progress-bar"><div class="fill" style="width: 98%"></div></div>
+                        </div>
+                        <div class="user-strip">
+                            <img src="images/avatar-liam.png" alt="Liam" class="avatar" onerror="this.src='https://ui-avatars.com/api/?name=Liam&background=FFE082'">
+                            <span class="name">Liam</span>
+                            <div class="stats">
+                                <span>Skill Mastery</span><span>87%</span>
+                            </div>
+                            <div class="progress-bar"><div class="fill" style="width: 87%"></div></div>
+                        </div>
+                        <div class="user-strip">
+                            <img src="images/avatar-sophia.png" alt="Sophia" class="avatar" onerror="this.src='https://ui-avatars.com/api/?name=Sophia&background=C8E6C9'">
+                            <span class="name">Sophia</span>
+                            <div class="stats">
+                                <span>Project Success</span><span>92%</span>
+                            </div>
+                            <div class="progress-bar"><div class="fill" style="width: 92%"></div></div>
+                        </div>
+                    </div>
+
+                    <div class="leaderboard-column">
+                        <h3 class="section-title">Leaderboard</h3>
+                        <ul class="leaderboard-list">
+                            <li><span>1.</span> <strong>Bare Sahab</strong></li>
+                            <li><span>2.</span> <strong>Hamza Ali</strong></li>
+                            <li><span>3.</span> <strong>Mehfuz</strong></li>
+                            <li><span>4.</span> <strong>Ripon</strong></li>
+                            <li><span>5.</span> <strong>Anirudh</strong></li>
+                            <li><span>6.</span> <strong>Mankhi</strong></li>
+                            <li><span>7.</span> <strong>CCTV</strong></li>
+                            <li><span>8.</span> <strong>How How</strong></li>
+                            <li><span>9.</span> <strong>Gojo Satoru</strong></li>
+                        </ul>
+                    </div>
+
+                    <div class="ads-column">
+                        <div class="ad-card">
+                            <img src="images/ad-chatgpt.png" alt="ChatGPT Ad" onerror="this.src='https://placehold.co/300x160/e8eaf6/3f51b5?text=OpenAI+ChatGPT+Ad'">
+                        </div>
+                        <div class="ad-card">
+                            <img src="images/ad-organize.png" alt="Organize Ad" onerror="this.src='https://placehold.co/300x160/e0f2f1/009688?text=Organize+Resources'">
+                        </div>
+                    </div>
+                </div>
+
+                <footer class="main-footer">
+                    <div class="footer-top">
+                        <div class="footer-brand">
+                            <h3><i class="fa-solid fa-shapes"></i> Resourcely</h3>
+                            <p>Experience education you'll fall in love with — exclusive courses made to stand out.</p>
+                        </div>
+                        <div class="footer-links">
+                            <div>
+                                <h4>FIGMA</h4>
+                                <a href="#">About us</a><br>
+                                <a href="#">Our store</a>
+                            </div>
+                            <div>
+                                <h4>SUPPORT</h4>
+                                <a href="#">Contact us</a><br>
+                                <a href="#">Return Policy</a>
+                            </div>
+                            <div>
+                                <h4>SOCIAL MEDIA</h4>
+                                <a href="#"><i class="fa-brands fa-instagram"></i> tinkle_600</a><br>
+                                <a href="#"><i class="fa-brands fa-instagram"></i> tinkle_yes</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-huge-text">
+                        MONKE
+                    </div>
+                    <div class="footer-bottom">
+                        <p>© 2026 MONKE Inc. All rights reserved</p>
+                        <div class="footer-bottom-links">
+                            <a href="#">Terms of Service</a>
+                            <a href="#">Privacy Policy</a>
+                            <a href="#">Cookies</a>
+                        </div>
+                    </div>
+                </footer>
+            </section>
+        </main>
+    </div>
+    
+    <script>
+        // Update sidebar icons depending on scroll
+        const sections = document.querySelectorAll('.page-section');
+        const navLinks = document.querySelectorAll('.sidebar .menu-icons a.icon');
+
+        const observerOptions = {
+            root: document.querySelector('.main-content'),
+            rootMargin: '-50% 0px -50% 0px', // detects when section is in middle
+            threshold: 0
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    const id = entry.target.getAttribute('id');
+                    navLinks.forEach(link => {
+                        link.classList.remove('active');
+                        if(link.getAttribute('href') === '#' + id) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+        }, observerOptions);
+
+        sections.forEach(sec => {
+            observer.observe(sec);
+        });
+        
+        // Smooth scrolling for sidebar links
+        navLinks.forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetSection = document.querySelector(targetId);
+                targetSection.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+
+        // Other internal links like Get Started
+        document.querySelectorAll('a[href^="#page-"]').forEach(link => {
+            if(!link.classList.contains('icon')) {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetSection = document.querySelector(targetId);
+                    targetSection.scrollIntoView({ behavior: 'smooth' });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
